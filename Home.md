@@ -1,6 +1,12 @@
 # PostgreSQL-8.4 LTS
 
-This repository includes a long-term-support (LTS) branch (REL8_4_LTS) for the 8.4 release of PostgreSQL. This is not an official branch by the PostgreSQL Global Development Group (PGDG), but a community effort by credativ GmbH. The official support for PostgreSQL-8.4 has ended with version 8.4.22 in mid-2014.
+This repository includes a long-term-support (LTS) branch (REL8_4_LTS) for the 8.4 release of PostgreSQL. 
+
+## Affiliation
+
+This is not an official branch by the PostgreSQL Global Development Group (PGDG), but a community effort by credativ GmbH. The official support for PostgreSQL-8.4 has ended with version 8.4.22 in mid-2014. 
+
+For the official git repository including development and all officially maintained branches, see http://git.postgresql.org/gitweb/?p=postgresql.git
 
 ## Backpatching-Policy
 
