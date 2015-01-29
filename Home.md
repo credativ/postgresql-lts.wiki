@@ -8,6 +8,14 @@ This is not an official branch by the PostgreSQL Global Development Group (PGDG)
 
 For the official git repository including development and all officially maintained branches, see http://git.postgresql.org/gitweb/?p=postgresql.git
 
+## Release Policy
+
+Branch releases of the 8.4LTS branch are planned along or shortly after the official backbranch releases.
+
+## Versioning
+
+The releases are called 8.4.22lts1 (corresponding to a theoretical official 8.4.23), 8.4.22lts2 and so on, to distinguish them from the official PostgreSQL-8.4 stable releases.
+
 ## Backpatching-Policy
 
 We are continuing the backpatching policy of the upstream PostgreSQL project. In particular, we are only backpatching commits to the 9.0 (REL9_0_STABLE) branch, as long as they are applicable to 8.4.
