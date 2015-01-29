@@ -1,0 +1,28 @@
+# PostgreSQL-8.4 LTS
+
+This repository includes a long-term-support (LTS) branch (REL8_4_LTS) for the 8.4 release of PostgreSQL. This is not an official branch by the PostgreSQL Global Development Group (PGDG), but a community effort by credativ GmbH. The official support for PostgreSQL-8.4 has ended with version 8.4.22 in mid-2014.
+
+## Backpatching-Policy
+
+We are continuing the backpatching policy of the upstream PostgreSQL project. In particular, we are only backpatching commits to the 9.0 (REL9_0_STABLE) branch, as long as they are applicable to 8.4.
+
+## Skipped Changes
+
+The following commits from the REL9_0_STABLE branch were identified as unnecessary for 8.4 and not backpatched:
+
+* d5e70c73 "MSVC: Substitute $(top_builddir) in REGRESS_OPTS." (code doesn't exist in 8.4)
+* 44c51832 "Fix psql \s to work with recent libedit, and add pager support." (code doesn't exist in 8.4)
+* 1f89fc21 "Handle border = 3 in expanded mode" (code doesn't exist in 8.4)
+* 31021e7b "Fix core dump in pg_dump --binary-upgrade on zero-column composite type." (code doesn't exist in 8.4)
+* 681dbe7d "Fix race condition between hot standby and restoring a full-page image." (hot-standby specific bufix)
+* 9880fea4 "Allow "dbname" from connection string to be overridden in PQconnectDBParams" (code doesn't exist in 8.4)
+* 662eebdc "Fix planning of SELECT FOR UPDATE on child table with partial index." (not an 8.4 bug, see http://www.postgresql.org/message-id/20141211.192938.41300495.horiguchi.kyotaro@lab.ntt.co.jp)
+* 961df185 "Fix file descriptor leak after failure of a \setshell command in pgbench." (code doesn't exist in 8.4)
+* a2969bd7 "Fix off-by-one loop count in MapArrayTypeName, and get rid of static array." (code doesn't exist in 8.4)
+* d168d0e6 "Recognize Makefile line continuations in fetchRegressOpts()." (code doesn't exist in 8.4)
+
+## Open Issues
+
+The following commits from the REL9_0_STABLE branch were identified as relevant, but were not yet addressed:
+
+* f5e4e92f "Fix corner case where SELECT FOR UPDATE could return a row twice." (code is totally different in 8.4, but bug exists, see http://www.postgresql.org/message-id/20141211.192721.173418729.horiguchi.kyotaro@lab.ntt.co.jp)
