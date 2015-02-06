@@ -37,6 +37,7 @@ The following commits from the REL9_0_STABLE branch were identified as unnecessa
 * 93d7706c "Fix volatile-safety issue in asyncQueueReadAllNotifications()." (code doesn't exist in 8.4)
 * da8954b7 "Fix BuildIndexValueDescription for expressions" (code doesn't exist in 8.4)
 * b09ca883 "doc: Improve claim about location of pg_service.conf" (code doesn't exist in 8.4)
+
 ## Open Issues
 
 The following commits from the REL9_0_STABLE branch were identified as relevant, but were not yet addressed:
