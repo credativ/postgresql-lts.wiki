@@ -34,9 +34,12 @@ The following commits from the REL9_0_STABLE branch were identified as unnecessa
 * 961df185 "Fix file descriptor leak after failure of a \setshell command in pgbench." (code doesn't exist in 8.4)
 * a2969bd7 "Fix off-by-one loop count in MapArrayTypeName, and get rid of static array." (code doesn't exist in 8.4)
 * d168d0e6 "Recognize Makefile line continuations in fetchRegressOpts()." (code doesn't exist in 8.4)
-
+* 93d7706c "Fix volatile-safety issue in asyncQueueReadAllNotifications()." (code doesn't exist in 8.4)
+* da8954b7 "Fix BuildIndexValueDescription for expressions" (code doesn't exist in 8.4)
+* b09ca883 "doc: Improve claim about location of pg_service.conf" (code doesn't exist in 8.4)
 ## Open Issues
 
 The following commits from the REL9_0_STABLE branch were identified as relevant, but were not yet addressed:
 
 * f5e4e92f "Fix corner case where SELECT FOR UPDATE could return a row twice." (code is totally different in 8.4, but bug exists, see http://www.postgresql.org/message-id/20141211.192721.173418729.horiguchi.kyotaro@lab.ntt.co.jp)
+* 3a206336 "Fix column-privilege leak in error-message paths" (most hunks do not apply to 8.4, but the changes in ri_triggers.c need to be analyzed again)
