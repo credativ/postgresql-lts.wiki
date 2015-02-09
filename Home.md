@@ -44,3 +44,4 @@ The following commits from the REL9_0_STABLE branch were identified as relevant,
 
 * f5e4e92f "Fix corner case where SELECT FOR UPDATE could return a row twice." (code is totally different in 8.4, but bug exists, see http://www.postgresql.org/message-id/20141211.192721.173418729.horiguchi.kyotaro@lab.ntt.co.jp)
 * 3a206336 "Fix column-privilege leak in error-message paths" (most hunks do not apply to 8.4, but the changes in ri_triggers.c need to be analyzed again)
+* Translations have not been addressed.
