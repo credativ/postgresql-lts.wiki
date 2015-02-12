@@ -16,6 +16,14 @@ Branch releases of the 8.4LTS branch are planned along or shortly after the offi
 
 The releases are called 8.4.22lts1 (corresponding to a theoretical official 8.4.23), 8.4.22lts2 and so on, to distinguish them from the official PostgreSQL-8.4 stable releases.
 
+## Releases
+
+### 8.4.22lts1
+
+Release: https://github.com/credativ/postgresql-lts/releases/tag/REL8_4_22LTS1
+
+Release Notes: https://github.com/credativ/postgresql-lts/wiki/Release_Notes_8_4_22LTS1
+
 ## Backpatching-Policy
 
 We are continuing the backpatching policy of the upstream PostgreSQL project. In particular, we are only backpatching commits to the 9.0 (REL9_0_STABLE) branch, as long as they are applicable to 8.4.
