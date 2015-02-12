@@ -3,7 +3,9 @@
 Release Date: 2015-02-05
 
 This release contains a variety of fixes from 8.4.22. For information about new
-features in the 8.4 major release, see the 8.4 release notes. This is not an official release by the PostgreSQL Global Development Group (PGDG), but a community effort by credativ GmbH.
+features in the 8.4 major release, see the 8.4 release notes. 
+
+This is not an official release by the PostgreSQL Global Development Group (PGDG), but a community effort by credativ GmbH.
 
 ## Migration to Version 8.4.22lts1
 
