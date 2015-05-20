@@ -32,6 +32,8 @@ We are continuing the backpatching policy of the upstream PostgreSQL project. In
 
 The following commits from the REL9_0_STABLE branch were identified as unnecessary for 8.4 and not backpatched:
 
+### 8.4.22lts1
+
 * d5e70c73 "MSVC: Substitute $(top_builddir) in REGRESS_OPTS." (code doesn't exist in 8.4)
 * 44c51832 "Fix psql \s to work with recent libedit, and add pager support." (code doesn't exist in 8.4)
 * 1f89fc21 "Handle border = 3 in expanded mode" (code doesn't exist in 8.4)
@@ -46,10 +48,36 @@ The following commits from the REL9_0_STABLE branch were identified as unnecessa
 * da8954b7 "Fix BuildIndexValueDescription for expressions" (code doesn't exist in 8.4)
 * b09ca883 "doc: Improve claim about location of pg_service.conf" (code doesn't exist in 8.4)
 
+### 8.4.22lts2
+
+ * 248c096 "Fix assorted inconsistent function declarations." (functions do not exit in 8.4.)
+ * 4ae178f "pg_upgrade:  quote directory names in delete_old_cluster script" (no pg_upgrade in 8.4)
+ * c99ef9a "Fix misuse of memcpy() in check_ip()." (got removed later on in e48ce4f)
+ * 2eb59ad "Fix incorrect markup in documentation of window frame clauses." (markup does not exist in 8.4)
+ * 6997f22 "Fix ExecOpenScanRelation to take a lock on a ROW_MARK_COPY relation." (8.4 has no unlocked relations in the list)
+ * 72bbca2 "Fix GEQO to not assume its join order heuristic always works." (follow-up fix for a change not in 8.4)
+ * f1d75167 "Backport "Expose fsync_fname as a public API"." (fsync_fname does not exist in 8.4)
+ * 30ba0d0c "Recursively fsync() the data directory after a crash." (depends on f1d75167)
+ * 262fbcb9 "Fix some problems with patch to fsync the data directory." (follow-up commit to 30ba0d0c)
+ * ba7bee83 "Backport "Add pgreadlink() on Windows to read junction points"." (follow-up commit to 30ba0d0c)
+ * b93c8ea "Fix incorrect checking of deferred exclusion constraint after a HOT update." (exclusion constraints were introduced in 9.0)
+ * df161c9 "pg_upgrade:  force timeline 1 in the new cluster" (no pg_upgrade in 8.4)
+ * 2194aa9 "pg_upgrade:  only allow template0 to be non-connectable" (no pg_upgrade in 8.4)
+ * bd1cfde "Fix RBM_ZERO_AND_LOCK mode to not acquire lock on local buffers." (fix for skipped change 681dbe7d)
+ * 89c8fb65 "Fix error message in pre_sync_fname." (follow-up commit to 30ba0d0c)
+
 ## Open Issues
 
 The following commits from the REL9_0_STABLE branch were identified as relevant, but were not yet addressed:
 
+### 8.4.22lts1
+
 * f5e4e92f "Fix corner case where SELECT FOR UPDATE could return a row twice." (code is totally different in 8.4, but bug exists, see http://www.postgresql.org/message-id/20141211.192721.173418729.horiguchi.kyotaro@lab.ntt.co.jp)
 * 3a206336 "Fix column-privilege leak in error-message paths" (most hunks do not apply to 8.4, but the changes in ri_triggers.c need to be analyzed again)
+* Translations have not been addressed.
+
+### 8.4.22lts2
+
+* c981e599 "Recommend include_realm=1 in docs" (documentation only fix, but shoul be checked whether functionality is present in 8.4)
+* 725d7ca1 "Fix docs typo" (follow-up fix for c981e599)
 * Translations have not been addressed.
