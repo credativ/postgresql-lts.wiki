@@ -65,6 +65,10 @@ The following commits from the REL9_0_STABLE branch were identified as unnecessa
  * 2194aa9 "pg_upgrade:  only allow template0 to be non-connectable" (no pg_upgrade in 8.4)
  * bd1cfde "Fix RBM_ZERO_AND_LOCK mode to not acquire lock on local buffers." (fix for skipped change 681dbe7d)
  * 89c8fb65 "Fix error message in pre_sync_fname." (follow-up commit to 30ba0d0c)
+ * 557fcfa "psql: fix \connect with URIs and conninfo strings" (code does not exist in 8.4)
+ * 396ef6f "Remove workaround for ancient incompatibility between readline and libedit." (trade-off between old and new installations)
+ * 82e0d6e "Reconsider when to wait for WAL flushes/syncrep during commit." (bug only triggers with syncrep, which is not in 8.4)
+ * ce2fcc5 "Fixed array handling in ecpg." (requires several changes which have not been back-patched to 8.4 in earlier releases)
 
 ## Open Issues
 
