@@ -24,6 +24,12 @@ Release: https://github.com/credativ/postgresql-lts/releases/tag/REL8_4_22LTS1
 
 Release Notes: https://github.com/credativ/postgresql-lts/wiki/Release_Notes_8_4_22LTS1
 
+### 8.4.22lts2
+
+Release: https://github.com/credativ/postgresql-lts/releases/tag/REL8_4_22LTS2
+
+Release Notes: https://github.com/credativ/postgresql-lts/wiki/Release_Notes_8_4_22LTS2
+
 ## Backpatching-Policy
 
 We are continuing the backpatching policy of the upstream PostgreSQL project. In particular, we are only backpatching commits to the 9.0 (REL9_0_STABLE) branch, as long as they are applicable to 8.4.
@@ -69,6 +75,11 @@ The following commits from the REL9_0_STABLE branch were identified as unnecessa
  * 396ef6f "Remove workaround for ancient incompatibility between readline and libedit." (trade-off between old and new installations)
  * 82e0d6e "Reconsider when to wait for WAL flushes/syncrep during commit." (bug only triggers with syncrep, which is not in 8.4)
  * ce2fcc5 "Fixed array handling in ecpg." (requires several changes which have not been back-patched to 8.4 in earlier releases)
+
+### 8.4.22lts3
+
+ * e4a04e5a "Fix fsync-at-startup code to not treat errors as fatal." (follow-up fix to a commit not in 8.4)
+ * bf2f20c0 "Remove special cases for ETXTBSY from new fsync'ing logic." (follow-up change to a commit not in 8.4)
 
 ## Open Issues
 
