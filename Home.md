@@ -30,6 +30,12 @@ Release: https://github.com/credativ/postgresql-lts/releases/tag/REL8_4_22LTS2
 
 Release Notes: https://github.com/credativ/postgresql-lts/wiki/Release_Notes_8_4_22LTS2
 
+### 8.4.22lts3
+
+Release: https://github.com/credativ/postgresql-lts/releases/tag/REL8_4_22LTS3
+
+Release Notes: https://github.com/credativ/postgresql-lts/wiki/Release_Notes_8_4_22LTS3
+
 ## Backpatching-Policy
 
 We are continuing the backpatching policy of the upstream PostgreSQL project. In particular, we are only backpatching commits to the 9.0 (REL9_0_STABLE) branch, as long as they are applicable to 8.4.
