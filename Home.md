@@ -18,19 +18,25 @@ The releases are called 8.4.22lts1 (corresponding to a theoretical official 8.4.
 
 ## Releases
 
-### 8.4.22lts1
+### 8.4.22lts1 (2015-02-05)
+
+This release includes applicable changes from 9.0.19.
 
 Release: https://github.com/credativ/postgresql-lts/releases/tag/REL8_4_22LTS1
 
 Release Notes: https://github.com/credativ/postgresql-lts/wiki/Release_Notes_8_4_22LTS1
 
-### 8.4.22lts2
+### 8.4.22lts2 (2015-05-22)
+
+This release includes applicable changes from 9.0.20.
 
 Release: https://github.com/credativ/postgresql-lts/releases/tag/REL8_4_22LTS2
 
 Release Notes: https://github.com/credativ/postgresql-lts/wiki/Release_Notes_8_4_22LTS2
 
-### 8.4.22lts3
+### 8.4.22lts3 (2015-06-05)
+
+This release includes applicable changes from 9.0.21.
 
 Release: https://github.com/credativ/postgresql-lts/releases/tag/REL8_4_22LTS3
 
