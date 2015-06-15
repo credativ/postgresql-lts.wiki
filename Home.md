@@ -42,6 +42,14 @@ Release: https://github.com/credativ/postgresql-lts/releases/tag/REL8_4_22LTS3
 
 Release Notes: https://github.com/credativ/postgresql-lts/wiki/Release_Notes_8_4_22LTS3
 
+### 8.4.22lts4 (2015-06-15)
+
+This release includes applicable changes from 9.0.22.
+
+Release: https://github.com/credativ/postgresql-lts/releases/tag/REL8_4_22LTS4
+
+Release Notes: https://github.com/credativ/postgresql-lts/wiki/Release_Notes_8_4_22LTS4
+
 ## Backpatching-Policy
 
 We are continuing the backpatching policy of the upstream PostgreSQL project. In particular, we are only backpatching commits to the 9.0 (REL9_0_STABLE) branch, as long as they are applicable to 8.4.
@@ -92,6 +100,10 @@ The following commits from the REL9_0_STABLE branch were identified as unnecessa
 
  * e4a04e5a "Fix fsync-at-startup code to not treat errors as fatal." (follow-up fix to a commit not in 8.4)
  * bf2f20c0 "Remove special cases for ETXTBSY from new fsync'ing logic." (follow-up change to a commit not in 8.4)
+
+### 8.4.22lts4
+
+ * dbd99c7f "Fix incorrect order of database-locking operations in InitPostgres()." (code does not exist in 8.4)
 
 ## Open Issues
 
