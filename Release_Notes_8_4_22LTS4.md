@@ -20,9 +20,9 @@ upgrading from a version earlier than 8.4.22, see the relevant release notes.
 
 * Fix rare failure to invalidate relation cache init file (Tom Lane)
 
-  With just the wrong timing of concurrent activity, a <command>VACUUM
-  FULL</> on a system catalog might fail to update the <quote>init file</>
-  that's used to avoid cache-loading work for new sessions.  This would
-  result in later sessions being unable to access that catalog at all.
+  With just the wrong timing of concurrent activity, a VACUUM FULL on
+  a system catalog might fail to update the init file that's used to 
+  avoid cache-loading work for new sessions.  This would result in 
+  later sessions being unable to access that catalog at all.
   This is a very ancient bug, but it's so hard to trigger that no
   reproducible case had been seen until recently.
