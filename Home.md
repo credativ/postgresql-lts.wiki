@@ -18,7 +18,7 @@ The releases are called 8.4.22lts1 (corresponding to a theoretical official 8.4.
 
 ## Releases
 
-### 8.4.22lts1 (2015-02-05)
+### 8.4.22lts1 (2015-02-12)
 
 This release includes applicable changes from 9.0.19.
 
