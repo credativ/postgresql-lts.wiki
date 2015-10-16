@@ -121,6 +121,7 @@ The following commits from the REL9_0_STABLE branch were identified as unnecessa
  * 6718f07a "Fix postmaster's handling of a startup-process crash" (Hot standby-related change)
  * 2d8c136e "Blacklist xlc 32-bit inlining" (Depends on an earlier change which did not get backported to 8.4)
  * 47ae6bc5 "Fix compiler warning about unused function in non-readline case." (Does not apply to 8.4)
+ * 44297a05 "Let compiler handle size calculation of bool types." (depends on several other ECPG changes which did not get backported to 8.4)
 
 ## Open Issues
 
@@ -137,7 +138,3 @@ The following commits from the REL9_0_STABLE branch were identified as relevant,
 * c981e599 "Recommend include_realm=1 in docs" (documentation only fix, but shoul be checked whether functionality is present in 8.4)
 * 725d7ca1 "Fix docs typo" (follow-up fix for c981e599)
 * Translations have not been addressed.
-
-### 8.4.22lts5
-
- * 44297a05 "Let compiler handle size calculation of bool types." (depends on several other ECPG changes which have not been backpatched so far)
