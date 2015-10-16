@@ -50,6 +50,14 @@ Release: https://github.com/credativ/postgresql-lts/releases/tag/REL8_4_22LTS4
 
 Release Notes: https://github.com/credativ/postgresql-lts/wiki/Release_Notes_8_4_22LTS4
 
+### 8.4.22lts5 (2015-10-16)
+
+This release includes applicable changes from 9.0.23.
+
+Release: https://github.com/credativ/postgresql-lts/releases/tag/REL8_4_22LTS5
+
+Release Notes: https://github.com/credativ/postgresql-lts/wiki/Release_Notes_8_4_22LTS5
+
 ## Backpatching-Policy
 
 We are continuing the backpatching policy of the upstream PostgreSQL project. In particular, we are only backpatching commits to the 9.0 (REL9_0_STABLE) branch, as long as they are applicable to 8.4.
@@ -105,6 +113,15 @@ The following commits from the REL9_0_STABLE branch were identified as unnecessa
 
  * dbd99c7f "Fix incorrect order of database-locking operations in InitPostgres()." (code does not exist in 8.4)
 
+### 8.4.22lts5
+
+ * e1ca691f "Avoid hot standby cancels from VAC FREEZE" (code does not exist in 8.4 and got reverted anyway)
+ * 2cb58109 "Revoke incorrectly applied patch version" (reverts e1ca691f which got skipped)
+ * 6087bf1a "Fix null pointer dereference in "\c" psql command" (This is a fix for skipped change 557fcfa)
+ * 6718f07a "Fix postmaster's handling of a startup-process crash" (Hot standby-related change)
+ * 2d8c136e "Blacklist xlc 32-bit inlining" (Depends on an earlier change which did not get backported to 8.4)
+ * 47ae6bc5 "Fix compiler warning about unused function in non-readline case." (Does not apply to 8.4)
+
 ## Open Issues
 
 The following commits from the REL9_0_STABLE branch were identified as relevant, but were not yet addressed:
@@ -120,3 +137,7 @@ The following commits from the REL9_0_STABLE branch were identified as relevant,
 * c981e599 "Recommend include_realm=1 in docs" (documentation only fix, but shoul be checked whether functionality is present in 8.4)
 * 725d7ca1 "Fix docs typo" (follow-up fix for c981e599)
 * Translations have not been addressed.
+
+### 8.4.22lts5
+
+ * 44297a05 "Let compiler handle size calculation of bool types." (depends on several other ECPG changes which have not been backpatched so far)
